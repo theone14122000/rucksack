@@ -1,4 +1,4 @@
-import React from "react";
+break this fileimport React from "react";
 import Link from "next/link";
 import { ArrowRight, Mountain, Train, Compass, Star, MapPin, MessageSquare } from "lucide-react";
 import { Reveal, Parallax } from "@/components/ui/Reveal";
